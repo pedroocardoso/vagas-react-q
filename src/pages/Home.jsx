@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import Header from '../components/Header'
 import Hero from '../components/Hero'
 import '../App.css'
@@ -17,7 +18,7 @@ function Home() {
         title="As melhores vagas em startups de tecnologia"
         subtitle="Encontre oportunidades reais em empresas curadas. Sem cadastro, sem barreiras"
       >
-        <button id="bt" className="btn cta">Publicar Vaga - $299</button>
+        <Link to="/publicar-vaga" id="bt" className="btn cta">Publicar Vaga - $299</Link>
       </Hero>  
 
       <div className="conteudo">

@@ -77,6 +77,8 @@ header a:hover {
 }
 
 .btn {
+    display: inline-block;
+    text-decoration: none;
     font-family: inherit;
     font-size: 14px;
     font-weight: 700;
@@ -94,6 +96,11 @@ header a:hover {
     background-color: var(--verde-escuro);
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(0, 91, 73, 0.30);
+}
+
+header .btn,
+header .btn:hover {
+    color: var(--branco);
 }
 
 .btn:active {
