@@ -26,27 +26,27 @@
 - [x] Filtros no celular: painel no topo, recolhível (Mostrar/Ocultar), contador de filtros ativos e opções em "chips"
 
 ### 3. Publicar vaga (1,0 + 1,5)
-- [ ] Criar a página e a rota de publicar vaga
-- [ ] Botões "Publicar Vaga" (Header e Hero) levam para a página
-- [ ] Formulário com todos os campos da vaga, exceto `id` e `publicada`
-- [ ] Ao salvar, valida os campos → mensagem de erro se algum estiver em branco
-- [ ] Com tudo preenchido → chama a função `salvar()` vazia e mostra mensagem de sucesso
+- [x] Criar a página e a rota de publicar vaga (`/publicar-vaga`)
+- [x] Botões "Publicar Vaga" (Header e Hero) levam para a página
+- [x] Formulário com todos os campos da vaga, exceto `id` e `publicada`
+- [x] Ao salvar, valida os campos → mensagem de erro se algum estiver em branco
+- [x] Com tudo preenchido → chama a função `salvar()` vazia e mostra mensagem de sucesso
 
 ### 4. Ícone da vaga (0,1 + 0,4)
-- [ ] Ícone = primeira letra da empresa, calculada a partir do dado (hoje é um `"V"` fixo)
+- [x] Ícone = primeira letra da empresa, calculada a partir do dado (`empresa.charAt(0)`)
 
 ### 5. VagaCard por props (0,1 + 0,4)
 - [x] Recebe `id`, `cargo`, `salario`, `modelo` e `publicada` por props
-- [ ] Remover o `"Vercel"` fixo e usar a prop `empresa`
-- [ ] Passar `area` (e os campos novos) de `Vagas.jsx` para o card
+- [x] Remover o `"Vercel"` fixo e usar a prop `empresa`
+- [x] Passar `area` (e os campos novos `tipo` e `localizacao`) de `Vagas.jsx` para o card
 
 ### 6. Melhorias de design e funcionalidade (0,1 + 0,9)
-- [ ] Layout da tela de login (em andamento)
+- [x] Layout da tela de login (fundo em tela cheia, cartão translúcido, ícones nos campos, título "OpenBoard")
 - [x] Home redesenhada (paleta verde, variáveis CSS, cards com hover, depoimentos em grid, fonte Inter)
 - [x] Detalhes da vaga: link "Visualizar próxima vaga" ao lado do título (na última vaga vira o texto "Esta é a última vaga")
 - [x] Detalhes da vaga: breadcrumb, seções (empresa, jornada, benefícios), resumo lateral e tela de "não encontrada" estilizada
-- [ ] _(outras melhorias…)_
-- [ ] Cada melhoria descrita no README.md
+- [x] Outras: candidatura por vaga, ScrollToTop, filtros no celular, contador singular/plural, formulário de publicar com selects e destaque por campo
+- [x] Cada melhoria descrita no README.md
 
 ### 7. Alterações durante a apresentação (0,5 + 1,0)
 - [ ] Entender cada parte do código para conseguir alterar ao vivo
@@ -60,8 +60,8 @@
 - [x] Cada seção da Home é um componente em `components/` (−1)
 - [x] O modelo da vaga tem todos os campos do exemplo (−2)
 - [x] Vagas com `.map()` e `key={item.id}` → ids únicos de 1 a 15 (−2,5)
-- [ ] Depoimentos com `.map()` e `key={item.id}` → hoje estão escritos à mão (−2,5)
-- [ ] README.md no modelo pedido (−0,5)
+- [x] Depoimentos com `.map()` e `key={item.id}` → dados em `src/data/depoimentos.js` (−2,5)
+- [x] README.md no modelo pedido (−0,5): conferir os nomes do grupo
 - [x] Commits no meu usuário (−1,5)
 - [ ] Commits de cada colega do grupo, se houver (−1,5 por pessoa)
 
