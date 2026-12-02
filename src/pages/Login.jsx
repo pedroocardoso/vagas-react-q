@@ -13,7 +13,7 @@ function Login() {
             <div className="divForm">
                 <div className="loginLogo">
                     <span className="loginIcon"><i className="fa-solid fa-briefcase"></i></span>
-                    <h1 className="logoTitulo">Sistema de Vagas</h1>
+                    <h1 className="logoTitulo">OpenBoard</h1>
                     <h4 className="logoSubtitulo">Conectando talentos e oportunidades</h4>
                 </div>
 
