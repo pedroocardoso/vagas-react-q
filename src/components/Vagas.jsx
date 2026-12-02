@@ -83,6 +83,7 @@ function Vagas (){
                         publicada={vaga.publicada}
                         tipo={vaga.tipo}
                         area={vaga.area}
+                        localizacao={vaga.localizacao}
                     />
                 ))
             )}
