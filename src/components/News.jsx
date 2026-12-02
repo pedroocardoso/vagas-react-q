@@ -1,8 +1,8 @@
 import { useState } from "react";
 function News(){
     const [email, setEmail] = useState('');
-    const [error] = useState('');
-    const [success] = useState('');
+    const [error, setError] = useState('');
+    const [success, setSucess] = useState('');
 
     function handleOnClick(e) {
         e.preventDefault();
