@@ -60,7 +60,7 @@ function Vagas (){
         <main>
             <div className="conteudo__header">
                 <h2>Últimas vagas</h2>
-                <span>{total} {total === 1 ? 'vaga' : 'vagas'} - atualizado agora</span>
+                <span>{total} de {vagaList.length} {total === 1 ? 'vaga' : 'vagas'} - atualizado agora</span>
             </div>
 
             {total === 0 ? (
